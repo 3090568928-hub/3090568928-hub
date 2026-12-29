@@ -11,8 +11,8 @@
 | [**光学去摩尔纹与去紫边** · `OpticalClean`](https://github.com/3090568928-hub/OpticalClean) | 基于 2D FFT 自适应陷波的织物摩尔纹抑制、紫边消除与抗光晕放大 | [![CI](https://github.com/3090568928-hub/OpticalClean/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/OpticalClean/actions/workflows/ci.yml) |
 | [**商拍纯数学修图套件** · `PhotoSpecKit`](https://github.com/3090568928-hub/PhotoSpecKit) | CIE Lab 纹理保真多色换色、200% 细节拼版、组图色温拉齐与多平台规格导出 | [![CI](https://github.com/3090568928-hub/PhotoSpecKit/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/PhotoSpecKit/actions/workflows/ci.yml) |
 | [**离线商拍媒体批处理** · `MediaKit`](https://github.com/3090568928-hub/MediaKit) | 无损剥离 EXIF/GPS（保留 ICC 色彩配置）、长图自动切片、定体积压缩与视觉差异对比 | [![CI](https://github.com/3090568928-hub/MediaKit/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/MediaKit/actions/workflows/ci.yml) |
-| **电商文案合规与视觉质检** · `EcomAudit` | 广告法规则审稿（含水洗标豁免）与六维主图质量客观评分 | 发布中 |
-| **离线表格与数据对账** · `DataForge` | 零外部依赖读写 XLSX/CSV/JSON、主键语义比对、去重与防乱码导出 | 发布中 |
+| [**电商文案合规与视觉质检** · `EcomAudit`](https://github.com/3090568928-hub/EcomAudit) | 广告法规则审稿（含水洗标豁免）与六维主图质量客观评分 | [![CI](https://github.com/3090568928-hub/EcomAudit/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/EcomAudit/actions/workflows/ci.yml) |
+| [**离线表格与数据对账** · `DataForge`](https://github.com/3090568928-hub/DataForge) | 零外部依赖读写 XLSX/CSV/JSON、主键语义比对、去重与防乱码导出 | [![CI](https://github.com/3090568928-hub/DataForge/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/DataForge/actions/workflows/ci.yml) |
 
 ### AI 工程与可观测性
 
@@ -22,8 +22,8 @@
 | [**多引擎 AI 用量看板** · `AITokenMonitor`](https://github.com/3090568928-hub/AITokenMonitor) | 跨客户端 Token 消耗、Prompt 缓存命中率与配额重置倒计时离线统计 | [![CI](https://github.com/3090568928-hub/AITokenMonitor/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/AITokenMonitor/actions/workflows/ci.yml) |
 | [**本地模型缓存与压缩网关** · `PromptCacheGW`](https://github.com/3090568928-hub/PromptCacheGW) | OpenAI / Anthropic 兼容回环缓存、高噪输出熵压缩与前缀断链诊断 | [![CI](https://github.com/3090568928-hub/PromptCacheGW/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/PromptCacheGW/actions/workflows/ci.yml) |
 | [**多源日志诊断分析器** · `LogSurgeon`](https://github.com/3090568928-hub/LogSurgeon) | 跨文件时间轴对齐、异常堆栈折叠与突发根因聚类，输出离线 HTML 诊断报告 | [![CI](https://github.com/3090568928-hub/LogSurgeon/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/LogSurgeon/actions/workflows/ci.yml) |
-| **Agent 因果轨迹诊断器** · `AgentInspect` | 会话轨迹只读审计，定位重试死循环、缓存断崖、静默卡顿与上下文膨胀 | 发布中 |
-| **本地服务红线压测与混沌测试** · `ChaosBench` | 内置 43 端口安全围栏的 Keep-Alive P99 压测与 8 路畸形协议模糊测试 | 发布中 |
+| [**Agent 因果轨迹诊断器** · `AgentInspect`](https://github.com/3090568928-hub/AgentInspect) | 会话轨迹只读审计，定位重试死循环、缓存断崖、静默卡顿与上下文膨胀 | [![CI](https://github.com/3090568928-hub/AgentInspect/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/AgentInspect/actions/workflows/ci.yml) |
+| **本地服务红线压测与混沌测试** · `ChaosBench` | 内置 43 端口安全围栏的 Keep-Alive P99 压测与 8 路畸形协议模糊测试 | 待上架 |
 
 ### 桌面系统、音频与网络
 
@@ -31,26 +31,26 @@
 | :--- | :--- | :---: |
 | [**Windows 分应用代理控制台** · `PerAppProxy`](https://github.com/3090568928-hub/PerAppProxy) | 四模式互斥分流代理（分应用 / 全域 TUN / 游戏加速 / 零驱动纯净）与 Web 控制面板 | [![CI](https://github.com/3090568928-hub/PerAppProxy/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/PerAppProxy/actions/workflows/ci.yml) |
 | [**多音箱混音与 Fluent 音量条** · `MultiSpeakerMixer`](https://github.com/3090568928-hub/MultiSpeakerMixer) | 面向多路 USB 音箱的零延迟混音台、自定义百分比 LUT 标定与 Win11 抗锯齿浮窗 | [![CI](https://github.com/3090568928-hub/MultiSpeakerMixer/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/MultiSpeakerMixer/actions/workflows/ci.yml) |
+| [**多音箱声学延时与驻波诊断** · `AcousticProbe`](https://github.com/3090568928-hub/AcousticProbe) | Farina 扫频反卷积、GCC-PHAT 亚采样延时测距与房间驻波均衡建议 | [![CI](https://github.com/3090568928-hub/AcousticProbe/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/AcousticProbe/actions/workflows/ci.yml) |
 | [**局域网扫码原图直传** · `LAN-Drop`](https://github.com/3090568928-hub/LAN-Drop) | 手机与电脑免装客户端原图无损互传与双向剪贴板，内置纯标准库二维码编码 | [![CI](https://github.com/3090568928-hub/LAN-Drop/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/LAN-Drop/actions/workflows/ci.yml) |
 | [**Windows 桌面自动化桥接** · `screenops`](https://github.com/3090568928-hub/screenops) | 坐标网格截屏、前台守卫批量点击、UIA 控件检索与本地 OCR 桥接层 | [![CI](https://github.com/3090568928-hub/screenops/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/screenops/actions/workflows/ci.yml) |
 | [**GitHub 中文增强扩展** · `github-`](https://github.com/3090568928-hub/github-) | 零登录、零 API Key 的 Edge / Chrome 扩展，提供界面汉化与 README 双语对照 | [![CI](https://github.com/3090568928-hub/github-/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/github-/actions/workflows/ci.yml) |
-| **多音箱声学延时与驻波诊断** · `AcousticProbe` | Farina 扫频反卷积、GCC-PHAT 亚采样延时测距与房间驻波均衡建议 | 发布中 |
-| **Windows 原子多窗布局引擎** · `WinLayout` | 基于 `DeferWindowPos` 的非置顶窗口快照、切屏自愈与四种平铺布局 | 发布中 |
-| **本机端口与持久化安全哨兵** · `NetSentinel` | 监听端口、异常外连、计划任务与自启动项只读基线比对与漂移审计 | 发布中 |
+| **Windows 原子多窗布局引擎** · `WinLayout` | 基于 `DeferWindowPos` 的非置顶窗口快照、切屏自愈与四种平铺布局 | 待上架 |
+| **本机端口与持久化安全哨兵** · `NetSentinel` | 监听端口、异常外连、计划任务与自启动项只读基线比对与漂移审计 | 待上架 |
 
 ### 极速检索、存储与架构分析
 
 | 项目 | 简介 | 状态 |
 | :--- | :--- | :---: |
 | [**本地文档与以图搜图引擎** · `LocalFinder`](https://github.com/3090568928-hub/LocalFinder) | 离线全文检索（XLSX / DOCX / PPTX / Markdown）与感知哈希以图搜图控制台 | [![CI](https://github.com/3090568928-hub/LocalFinder/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/LocalFinder/actions/workflows/ci.yml) |
+| [**离线中英混合检索引擎** · `HybridSearch`](https://github.com/3090568928-hub/HybridSearch) | 256 维 Int8 对称量化向量结合 BM25 与 RRF 倒数排名融合，纯 NumPy 毫秒召回 | [![CI](https://github.com/3090568928-hub/HybridSearch/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/HybridSearch/actions/workflows/ci.yml) |
+| [**内容定义分块增量同步** · `FastCDCSync`](https://github.com/3090568928-hub/FastCDCSync) | 纯标准库 Gear64 FastCDC 与 HMAC-SHA256 签名恢复，头部插字节仍节省 98% 流量 | [![CI](https://github.com/3090568928-hub/FastCDCSync/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/FastCDCSync/actions/workflows/ci.yml) |
 | [**显卡显存实时编排器** · `VramOrchestrator`](https://github.com/3090568928-hub/VramOrchestrator) | 原生 NVML 毫秒级显存遥测（比 `nvidia-smi` 快 140 倍）与防爆显存排程 | [![CI](https://github.com/3090568928-hub/VramOrchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/VramOrchestrator/actions/workflows/ci.yml) |
+| [**SQLite 只读健康体检仪** · `SQLiteDoctor`](https://github.com/3090568928-hub/SQLiteDoctor) | 强制只读 B-Tree 碎片、WAL 膨胀、全表扫描诊断与沙盒 VACUUM 演练 | [![CI](https://github.com/3090568928-hub/SQLiteDoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/SQLiteDoctor/actions/workflows/ci.yml) |
 | [**磁盘空间透视与精确去重** · `DiskLens`](https://github.com/3090568928-hub/DiskLens) | 只读交互式矩形树图分析与三段式 SHA-256 零误判重复文件扫描 | [![CI](https://github.com/3090568928-hub/DiskLens/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/DiskLens/actions/workflows/ci.yml) |
 | [**离线代码架构图谱器** · `ArchifyLocal`](https://github.com/3090568928-hub/ArchifyLocal) | AST 导入拓扑解析、Tarjan 循环依赖检测与交互式 SVG / Mermaid 导出 | [![CI](https://github.com/3090568928-hub/ArchifyLocal/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/ArchifyLocal/actions/workflows/ci.yml) |
-| **离线中英混合检索引擎** · `HybridSearch` | 256 维 Int8 对称量化向量结合 BM25 与 RRF 倒数排名融合，纯 NumPy 毫秒召回 | 发布中 |
-| **内容定义分块增量同步** · `FastCDCSync` | 纯标准库 Gear64 FastCDC 与 HMAC-SHA256 签名恢复，头部插字节仍节省 98% 流量 | 发布中 |
-| **书签清洗与双链笔记库** · `ClipVault` | 浏览器书签追踪参数剥离、去重、Markdown 双向链接图谱与中英全文检索 | 发布中 |
-| **SQLite 只读健康体检仪** · `SQLiteDoctor` | 强制只读 B-Tree 碎片、WAL 膨胀、全表扫描诊断与沙盒 VACUUM 演练 | 发布中 |
-| **NTFS 日志与零拷贝搜盘引擎** · `USNRadar` | 原生 USN Journal 探测与 `mmap` 三元组索引，15 万文件亚毫秒检索 | 发布中 |
+| **书签清洗与双链笔记库** · `ClipVault` | 浏览器书签追踪参数剥离、去重、Markdown 双向链接图谱与中英全文检索 | 待上架 |
+| **NTFS 日志与零拷贝搜盘引擎** · `USNRadar` | 原生 USN Journal 探测与 `mmap` 三元组索引，15 万文件亚毫秒检索 | 待上架 |
 
 ---
 
