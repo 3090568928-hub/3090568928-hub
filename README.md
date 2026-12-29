@@ -23,7 +23,7 @@
 | [**本地模型缓存与压缩网关** · `PromptCacheGW`](https://github.com/3090568928-hub/PromptCacheGW) | OpenAI / Anthropic 兼容回环缓存、高噪输出熵压缩与前缀断链诊断 | [![CI](https://github.com/3090568928-hub/PromptCacheGW/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/PromptCacheGW/actions/workflows/ci.yml) |
 | [**多源日志诊断分析器** · `LogSurgeon`](https://github.com/3090568928-hub/LogSurgeon) | 跨文件时间轴对齐、异常堆栈折叠与突发根因聚类，输出离线 HTML 诊断报告 | [![CI](https://github.com/3090568928-hub/LogSurgeon/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/LogSurgeon/actions/workflows/ci.yml) |
 | [**Agent 因果轨迹诊断器** · `AgentInspect`](https://github.com/3090568928-hub/AgentInspect) | 会话轨迹只读审计，定位重试死循环、缓存断崖、静默卡顿与上下文膨胀 | [![CI](https://github.com/3090568928-hub/AgentInspect/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/AgentInspect/actions/workflows/ci.yml) |
-| **本地服务红线压测与混沌测试** · `ChaosBench` | 内置 43 端口安全围栏的 Keep-Alive P99 压测与 8 路畸形协议模糊测试 | 待上架 |
+| [**本地服务红线压测与混沌测试** · `ChaosBench`](https://github.com/3090568928-hub/ChaosBench) | 内置 43 端口安全围栏的 Keep-Alive P99 压测与 8 路畸形协议模糊测试 | [![CI](https://github.com/3090568928-hub/ChaosBench/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/ChaosBench/actions/workflows/ci.yml) |
 
 ### 桌面系统、音频与网络
 
@@ -35,8 +35,8 @@
 | [**局域网扫码原图直传** · `LAN-Drop`](https://github.com/3090568928-hub/LAN-Drop) | 手机与电脑免装客户端原图无损互传与双向剪贴板，内置纯标准库二维码编码 | [![CI](https://github.com/3090568928-hub/LAN-Drop/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/LAN-Drop/actions/workflows/ci.yml) |
 | [**Windows 桌面自动化桥接** · `screenops`](https://github.com/3090568928-hub/screenops) | 坐标网格截屏、前台守卫批量点击、UIA 控件检索与本地 OCR 桥接层 | [![CI](https://github.com/3090568928-hub/screenops/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/screenops/actions/workflows/ci.yml) |
 | [**GitHub 中文增强扩展** · `github-`](https://github.com/3090568928-hub/github-) | 零登录、零 API Key 的 Edge / Chrome 扩展，提供界面汉化与 README 双语对照 | [![CI](https://github.com/3090568928-hub/github-/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/github-/actions/workflows/ci.yml) |
-| **Windows 原子多窗布局引擎** · `WinLayout` | 基于 `DeferWindowPos` 的非置顶窗口快照、切屏自愈与四种平铺布局 | 待上架 |
-| **本机端口与持久化安全哨兵** · `NetSentinel` | 监听端口、异常外连、计划任务与自启动项只读基线比对与漂移审计 | 待上架 |
+| [**Windows 原子多窗布局引擎** · `WinLayout`](https://github.com/3090568928-hub/WinLayout) | 基于 `DeferWindowPos` 的非置顶窗口快照、切屏自愈与四种平铺布局 | [![CI](https://github.com/3090568928-hub/WinLayout/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/WinLayout/actions/workflows/ci.yml) |
+| [**本机端口与持久化安全哨兵** · `NetSentinel`](https://github.com/3090568928-hub/NetSentinel) | 监听端口、异常外连、计划任务与自启动项只读基线比对与漂移审计 | [![CI](https://github.com/3090568928-hub/NetSentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/NetSentinel/actions/workflows/ci.yml) |
 
 ### 极速检索、存储与架构分析
 
@@ -49,8 +49,8 @@
 | [**SQLite 只读健康体检仪** · `SQLiteDoctor`](https://github.com/3090568928-hub/SQLiteDoctor) | 强制只读 B-Tree 碎片、WAL 膨胀、全表扫描诊断与沙盒 VACUUM 演练 | [![CI](https://github.com/3090568928-hub/SQLiteDoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/SQLiteDoctor/actions/workflows/ci.yml) |
 | [**磁盘空间透视与精确去重** · `DiskLens`](https://github.com/3090568928-hub/DiskLens) | 只读交互式矩形树图分析与三段式 SHA-256 零误判重复文件扫描 | [![CI](https://github.com/3090568928-hub/DiskLens/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/DiskLens/actions/workflows/ci.yml) |
 | [**离线代码架构图谱器** · `ArchifyLocal`](https://github.com/3090568928-hub/ArchifyLocal) | AST 导入拓扑解析、Tarjan 循环依赖检测与交互式 SVG / Mermaid 导出 | [![CI](https://github.com/3090568928-hub/ArchifyLocal/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/ArchifyLocal/actions/workflows/ci.yml) |
-| **书签清洗与双链笔记库** · `ClipVault` | 浏览器书签追踪参数剥离、去重、Markdown 双向链接图谱与中英全文检索 | 待上架 |
-| **NTFS 日志与零拷贝搜盘引擎** · `USNRadar` | 原生 USN Journal 探测与 `mmap` 三元组索引，15 万文件亚毫秒检索 | 待上架 |
+| [**书签清洗与双链笔记库** · `ClipVault`](https://github.com/3090568928-hub/ClipVault) | 浏览器书签追踪参数剥离、去重、Markdown 双向链接图谱与中英全文检索 | [![CI](https://github.com/3090568928-hub/ClipVault/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/ClipVault/actions/workflows/ci.yml) |
+| [**NTFS 日志与零拷贝搜盘引擎** · `USNRadar`](https://github.com/3090568928-hub/USNRadar) | 原生 USN Journal 探测与 `mmap` 三元组索引，15 万文件亚毫秒检索 | [![CI](https://github.com/3090568928-hub/USNRadar/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/USNRadar/actions/workflows/ci.yml) |
 
 ---
 
