@@ -9,6 +9,7 @@
 | 项目 | 简介 | 状态 |
 | :--- | :--- | :---: |
 | [**光学去摩尔纹与去紫边** · `OpticalClean`](https://github.com/3090568928-hub/OpticalClean) | 基于 2D FFT 自适应陷波的织物摩尔纹抑制、紫边消除与抗光晕放大 | [![CI](https://github.com/3090568928-hub/OpticalClean/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/OpticalClean/actions/workflows/ci.yml) |
+| [**服装造型分类与参考图配对** · `ApparelMatcher`](https://github.com/3090568928-hub/ApparelMatcher) | 纯本地零显存六类服装造型识别、参考图干净度评分与离线交互画册导出 | [![CI](https://github.com/3090568928-hub/ApparelMatcher/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/ApparelMatcher/actions/workflows/ci.yml) |
 | [**商拍纯数学修图套件** · `PhotoSpecKit`](https://github.com/3090568928-hub/PhotoSpecKit) | CIE Lab 纹理保真多色换色、200% 细节拼版、组图色温拉齐与多平台规格导出 | [![CI](https://github.com/3090568928-hub/PhotoSpecKit/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/PhotoSpecKit/actions/workflows/ci.yml) |
 | [**离线商拍媒体批处理** · `MediaKit`](https://github.com/3090568928-hub/MediaKit) | 无损剥离 EXIF/GPS（保留 ICC 色彩配置）、长图自动切片、定体积压缩与视觉差异对比 | [![CI](https://github.com/3090568928-hub/MediaKit/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/MediaKit/actions/workflows/ci.yml) |
 | [**电商文案合规与视觉质检** · `EcomAudit`](https://github.com/3090568928-hub/EcomAudit) | 广告法规则审稿（含水洗标豁免）与六维主图质量客观评分 | [![CI](https://github.com/3090568928-hub/EcomAudit/actions/workflows/ci.yml/badge.svg)](https://github.com/3090568928-hub/EcomAudit/actions/workflows/ci.yml) |
